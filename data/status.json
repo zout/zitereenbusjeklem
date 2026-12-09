@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-08T17:03:40.115Z",
+  "gegenereerd": "2026-12-09T02:40:23.739Z",
   "downtimeUren": 4,
   "klem": false,
   "live": [],
@@ -12,7 +12,7 @@
     {
       "naam": "RTV Noord",
       "status": "ok",
-      "items": 54
+      "items": 53
     },
     {
       "naam": "OOG Groningen",
@@ -57,7 +57,7 @@
     {
       "naam": "Google Nieuws: \"busje klem Grunn\"",
       "status": "ok",
-      "items": 10
+      "items": 9
     },
     {
       "naam": "Google Nieuws: \"Pop Dijkemaweg viaduct\"",
@@ -77,7 +77,7 @@
     {
       "naam": "Google Nieuws: \"klem onder brug Groningen\"",
       "status": "ok",
-      "items": 43
+      "items": 42
     },
     {
       "naam": "Google Nieuws: \"klem tunnel Groningen bestelbus\"",
