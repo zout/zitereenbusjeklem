@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-19T20:27:06.013Z",
+  "gegenereerd": "2026-12-19T23:23:48.250Z",
   "downtimeUren": 4,
   "incidents": [
     {
@@ -405,6 +405,23 @@
         }
       ],
       "firstSeen": "2026-11-27T00:04:05.610Z"
+    },
+    {
+      "id": "4d02f0c35c",
+      "hotspot": "overig",
+      "type": "incident",
+      "titel": "Another year, another busje klem onder het viaduct bij de Oosterhaven",
+      "start": "2024-01-09T08:00:00.000Z",
+      "eind": "2024-01-09T12:00:00.000Z",
+      "bronnen": [
+        {
+          "titel": "Another year, another busje klem onder het viaduct bij de Oosterhaven",
+          "medium": "Sikkom",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZWhjR0pQTWNVZllZeXV6Ty1TUW13TldVdGh4NTBYVW1INlpocU5RZjFkS2daaUw1SVVSbUtxaWVzWi1ERWNCb0xiRkNnMl9NQkRLQzJuQmphc2JqQm5WVDhTMVktRi12YTZ6Zm9aMnR2ODdUUjQwWmlWR285dWU0U2pWRDRqTGxVdG04M1JTNUktSEVoemd0UkdxLVBpYk9BNFgzYWkxVHVwekxuSlVNUThhYw?oc=5",
+          "pubDate": "2024-01-09T08:00:00.000Z"
+        }
+      ],
+      "firstSeen": "2026-12-19T23:23:48.250Z"
     },
     {
       "id": "c62ccf87cb",
