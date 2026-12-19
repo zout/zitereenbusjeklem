@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-19T12:40:31.119Z",
+  "gegenereerd": "2026-12-19T17:19:49.721Z",
   "downtimeUren": 4,
   "incidents": [
     {
@@ -371,6 +371,23 @@
         }
       ],
       "firstSeen": "2026-11-09T06:41:22.712Z"
+    },
+    {
+      "id": "7e18c702ff",
+      "hotspot": "overig",
+      "type": "incident",
+      "titel": "Ja hoor. Weer een busje klem onder viaduct bij Oosterkade. Die kun je op een boodschap sturen.",
+      "start": "2023-04-04T07:00:00.000Z",
+      "eind": "2023-04-04T11:00:00.000Z",
+      "bronnen": [
+        {
+          "titel": "Ja hoor. Weer een busje klem onder viaduct bij Oosterkade. Die kun je op een boodschap sturen.",
+          "medium": "Sikkom",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOW9fWE1HU0kxMkxyMzI5YWNqcjFJZnBRY3pod1ZyeTYzV2xTLWE0dWQ5cGF4TzRDSE5zWU5iRkdWZFdWWC1vbnRNMzlPWHVpdDlJV3FzdFZ0Ny1yd2xzZWdTRERRdjMtcU5aOXdiTFBKOEpPTThZREF1VkVOVFhlcVgzZUZPWWNZMXp2bTJGUHM5WnlpWVpIYWNPNzhTYklDbU9tRWtmNHlDVDQyZjRMN1cyUGZCUjVpamhDckJ6dGZubWpjNV9yOGNmRGcycXZzMkg4SXBR?oc=5",
+          "pubDate": "2023-04-04T07:00:00.000Z"
+        }
+      ],
+      "firstSeen": "2026-12-19T17:19:49.721Z"
     },
     {
       "id": "48c4aa4864",
