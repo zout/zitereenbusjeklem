@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-20T14:45:31.136Z",
+  "gegenereerd": "2026-12-20T19:11:28.557Z",
   "downtimeUren": 4,
   "klem": false,
   "live": [],
@@ -12,7 +12,7 @@
     {
       "naam": "RTV Noord",
       "status": "ok",
-      "items": 53
+      "items": 54
     },
     {
       "naam": "OOG Groningen",
@@ -72,7 +72,7 @@
     {
       "naam": "Google Nieuws: \"Emmaviaduct klem\"",
       "status": "ok",
-      "items": 5
+      "items": 6
     },
     {
       "naam": "Google Nieuws: \"klem onder brug Groningen\"",
