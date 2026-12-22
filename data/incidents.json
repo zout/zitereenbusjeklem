@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-22T00:18:56.479Z",
+  "gegenereerd": "2026-12-22T06:57:47.697Z",
   "downtimeUren": 4,
   "incidents": [
     {
@@ -405,6 +405,23 @@
         }
       ],
       "firstSeen": "2026-11-27T00:04:05.610Z"
+    },
+    {
+      "id": "b05114fd79",
+      "hotspot": "a7",
+      "type": "incident",
+      "titel": "Keer wat anders dan busje klem: camper vastgereden onder A7-viaduct bij Kielerbocht",
+      "start": "2023-07-27T07:00:00.000Z",
+      "eind": "2023-07-27T11:00:00.000Z",
+      "bronnen": [
+        {
+          "titel": "Keer wat anders dan busje klem: camper vastgereden onder A7-viaduct bij Kielerbocht",
+          "medium": "Sikkom",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLVQ3Y294MWZwSVRCcGJJS3FKLXNMdGcwNF9rSkJzZTM0SGZLRzhXcUxoYUx5eU1feTRYOE1lUlNZSzM0V2NpVFF6U1pQOG5RMzRLaHFaZVBKX21ZUEljY2VVVm4wTU1VNlVLRno5U2F5OWhWQ2xlZVdXSlN3S19fRkxPcDlDOXNlUkJXV1FBbEJzeGVuTjdWc3VGMFdPczRRSE1XcElvNXJVN1ZkYWN0bDJrN1E4RTEyNUNtbkVIYi1aQmhES0E?oc=5",
+          "pubDate": "2023-07-27T07:00:00.000Z"
+        }
+      ],
+      "firstSeen": "2026-12-22T06:57:47.697Z"
     },
     {
       "id": "4d02f0c35c",
