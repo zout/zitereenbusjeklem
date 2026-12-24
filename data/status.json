@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2026-12-24T07:13:58.776Z",
+  "gegenereerd": "2026-12-24T14:55:45.114Z",
   "downtimeUren": 4,
   "klem": false,
   "live": [],
@@ -12,7 +12,7 @@
     {
       "naam": "RTV Noord",
       "status": "ok",
-      "items": 53
+      "items": 52
     },
     {
       "naam": "OOG Groningen",
@@ -26,8 +26,8 @@
     },
     {
       "naam": "Google Nieuws: \"busje vast viaduct Groningen\"",
-      "status": "HTTP 429",
-      "items": 0
+      "status": "ok",
+      "items": 23
     },
     {
       "naam": "Google Nieuws: \"bestelbus klem viaduct Groningen\"",
@@ -42,12 +42,12 @@
     {
       "naam": "Google Nieuws: \"vrachtwagen klem viaduct Groningen\"",
       "status": "ok",
-      "items": 9
+      "items": 8
     },
     {
       "naam": "Google Nieuws: \"klem onder viaduct Sikkom\"",
       "status": "ok",
-      "items": 13
+      "items": 14
     },
     {
       "naam": "Google Nieuws: \"busje klem Sikkom\"",
@@ -67,12 +67,12 @@
     {
       "naam": "Google Nieuws: \"Olgerweg viaduct\"",
       "status": "ok",
-      "items": 11
+      "items": 10
     },
     {
       "naam": "Google Nieuws: \"Emmaviaduct klem\"",
-      "status": "HTTP 429",
-      "items": 0
+      "status": "ok",
+      "items": 6
     },
     {
       "naam": "Google Nieuws: \"klem onder brug Groningen\"",
@@ -82,7 +82,7 @@
     {
       "naam": "Google Nieuws: \"klem tunnel Groningen bestelbus\"",
       "status": "ok",
-      "items": 9
+      "items": 10
     }
   ]
 }
