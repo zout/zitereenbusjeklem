@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2027-01-01T08:51:16.778Z",
+  "gegenereerd": "2027-01-01T17:14:13.576Z",
   "downtimeUren": 4,
   "incidents": [
     {
@@ -485,6 +485,23 @@
         }
       ],
       "firstSeen": "2026-11-03T10:18:48.479Z"
+    },
+    {
+      "id": "21928a464e",
+      "hotspot": "overig",
+      "type": "incident",
+      "titel": "Wééééér een busje klem onder viaduct in Stad. Dit keer in Stadspark",
+      "start": "2024-09-11T07:00:00.000Z",
+      "eind": "2024-09-11T11:00:00.000Z",
+      "bronnen": [
+        {
+          "titel": "Wééééér een busje klem onder viaduct in Stad. Dit keer in Stadspark",
+          "medium": "Sikkom",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTVpxWDdlVnQ1RmRaOFo2ekxYVjdWMm14LTV5bW9CTHVmTTdFdGQ5ZGxVYkkwSE90T2M4aGg2X0Y1eFJVY001Mmp1ZTBrNVJsdHE5Vkt1SDVoUnEzU3lDZGYtcVFBSXY5bW42YmFKMC0yRTUyMDdFOUtWWktrd0w4dWMzYzBLT3lSLUZVWGZTRllEa0xSTFpOM3lIWmpTZXM5VWQwTEwzSnc0QVhrV2k3eDVCb1N1OWwy?oc=5",
+          "pubDate": "2024-09-11T07:00:00.000Z"
+        }
+      ],
+      "firstSeen": "2027-01-01T17:14:13.576Z"
     },
     {
       "id": "213e0d4adf",

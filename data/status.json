@@ -1,5 +1,5 @@
 {
-  "gegenereerd": "2027-01-01T08:51:16.778Z",
+  "gegenereerd": "2027-01-01T17:14:13.576Z",
   "downtimeUren": 4,
   "klem": false,
   "live": [],
@@ -21,68 +21,68 @@
     },
     {
       "naam": "Google Nieuws: \"busje klem viaduct Groningen\"",
-      "status": "HTTP 503",
-      "items": 0
+      "status": "ok",
+      "items": 15
     },
     {
       "naam": "Google Nieuws: \"busje vast viaduct Groningen\"",
-      "status": "HTTP 429",
-      "items": 0
+      "status": "ok",
+      "items": 26
     },
     {
       "naam": "Google Nieuws: \"bestelbus klem viaduct Groningen\"",
-      "status": "HTTP 503",
-      "items": 0
+      "status": "ok",
+      "items": 18
     },
     {
       "naam": "Google Nieuws: \"bestelwagen klem viaduct Groningen\"",
-      "status": "HTTP 503",
-      "items": 0
+      "status": "ok",
+      "items": 16
     },
     {
       "naam": "Google Nieuws: \"vrachtwagen klem viaduct Groningen\"",
-      "status": "HTTP 503",
-      "items": 0
+      "status": "ok",
+      "items": 9
     },
     {
       "naam": "Google Nieuws: \"klem onder viaduct Sikkom\"",
-      "status": "HTTP 503",
-      "items": 0
+      "status": "ok",
+      "items": 17
     },
     {
       "naam": "Google Nieuws: \"busje klem Sikkom\"",
-      "status": "HTTP 429",
-      "items": 0
+      "status": "ok",
+      "items": 21
     },
     {
       "naam": "Google Nieuws: \"busje klem Grunn\"",
-      "status": "HTTP 503",
-      "items": 0
+      "status": "ok",
+      "items": 10
     },
     {
       "naam": "Google Nieuws: \"Pop Dijkemaweg viaduct\"",
-      "status": "HTTP 503",
-      "items": 0
+      "status": "ok",
+      "items": 10
     },
     {
       "naam": "Google Nieuws: \"Olgerweg viaduct\"",
-      "status": "HTTP 503",
-      "items": 0
+      "status": "ok",
+      "items": 10
     },
     {
       "naam": "Google Nieuws: \"Emmaviaduct klem\"",
-      "status": "HTTP 503",
-      "items": 0
+      "status": "ok",
+      "items": 8
     },
     {
       "naam": "Google Nieuws: \"klem onder brug Groningen\"",
-      "status": "HTTP 503",
-      "items": 0
+      "status": "ok",
+      "items": 48
     },
     {
       "naam": "Google Nieuws: \"klem tunnel Groningen bestelbus\"",
-      "status": "HTTP 429",
-      "items": 0
+      "status": "ok",
+      "items": 10
     }
   ]
 }
